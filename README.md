@@ -6,6 +6,7 @@ Skill miễn phí đi kèm các video của kênh YouTube **AI Performance**. M�
 | Skill | Video | Mô tả |
 |-------|-------|-------|
 | [vong-tu-cai-thien-skill](vong-tu-cai-thien-skill/) | AI Agent tự sửa chính nó, không cần huấn luyện lại | Vòng 4 bước để agent tự đề xuất sửa skill, chỉ nhận bản sửa không làm tụt phần nào, người dùng giữ bộ chấm |
+| [doi-tra](doi-tra/) | Vì sao kỹ sư Anthropic bảo đừng xây thêm agent nữa? | Skill mẫu cho shop online: trả lời khách đổi size, đổi màu, trả hàng, có script tra hạn đổi (số liệu minh hoạ, sửa theo shop của bạn) |
 
 ## Cài đặt
 - **Claude Code:** chép thư mục skill vào `~/.claude/skills/` (dùng mọi dự án) hoặc `.claude/skills/` trong dự án.
